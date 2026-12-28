@@ -338,9 +338,10 @@ a{color:inherit}
 
 .portfolio-carousel-viewport{
   flex:1;min-width:0;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;
-  -webkit-overflow-scrolling:touch;scrollbar-width:thin;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
 }
 .portfolio-carousel-viewport:focus-visible{outline:2px solid rgba(186,175,220,.9)}
+.portfolio-carousel-viewport::-webkit-scrollbar{display:none}
 .portfolio-carousel-track{display:flex;flex-direction:row;align-items:stretch;gap:16px;padding:4px 8px 14px;width:max-content}
 .portfolio-carousel-track .site-card{flex:0 0 auto;width:min(240px,calc(100vw - 120px));scroll-snap-align:center}
 .site-card-result{margin:10px auto 0;max-width:230px;font-size:12.5px;line-height:1.4;color:var(--muted);text-align:center}
@@ -1228,12 +1229,19 @@ body.nav-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){
   .nav-links a:not(.nav-cta)::before,.side-jump-dot,.side-jump-dot::before{transition:none}
 }
-/* Soft backdrops for depth: frosted stage panel behind the phones, ground shadow under each phone, ambient glow behind the other sections */
+/* Soft backdrops for depth: ground shadow under each phone, ambient glow behind the other sections */
 #portfolio-carousel.portfolio-carousel{isolation:isolate}
-#portfolio-carousel.portfolio-carousel::before{
-  content:"";position:absolute;inset:0 48px;z-index:-1;pointer-events:none;border-radius:36px;
-  background:linear-gradient(180deg,rgba(255,255,255,.05) 0%,rgba(255,255,255,.012) 100%);
-  border:1px solid rgba(255,255,255,.06);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 30px 70px rgba(0,0,0,.45);
+/* Slim side jump rail */
+.side-jump{right:6px;padding:4px 2px;gap:4px}
+.side-jump-btn{width:22px;height:22px;font-size:12px}
+.side-jump-dot{width:7px;height:7px}
+/* Portrait phones: no side arrows. Swipe or use the dots; phones line up from the left. */
+@media (orientation:portrait) and (max-width:899px){
+  #portfolio-carousel .carousel-nav-btn{display:none}
+  #portfolio-carousel.portfolio-carousel{margin-inline:-16px}
+  #portfolio-carousel .portfolio-carousel-viewport{scroll-padding-inline-start:16px}
+  #portfolio-carousel .portfolio-carousel-track{padding-inline:16px}
+  #portfolio-carousel .site-card{width:240px;scroll-snap-align:start}
 }
 .phone-frame::after{
   content:"";position:absolute;left:14%;right:14%;bottom:2px;height:20px;z-index:-1;pointer-events:none;
@@ -1269,7 +1277,7 @@ body.nav-open{overflow:hidden}
 .boot-lock{animation:boot-swipe .8s cubic-bezier(.6,0,.2,1) calc(var(--boot-delay) + 3.4s) forwards}
 .boot-lock svg{fill:currentColor}
 .boot-layer{inset:0;width:100%;height:100%}
-.boot-status{top:2.5%;right:7%;width:27%;height:auto}
+.boot-status{top:2.5%;right:4.5%;width:26%;height:auto}
 .boot-carrier{top:2.6%;left:10%;font-size:5cqw;font-weight:600;line-height:1.2}
 .boot-padlock{left:47%;top:7%;width:6%;height:auto}
 .boot-date{left:0;top:12.6%;width:100%;text-align:center;line-height:1;white-space:nowrap;font-size:7.4cqw;font-weight:700}
@@ -1524,7 +1532,7 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
     return '<path d="' + d + '" style="fill:url(#' + fill + ');stroke:' + rim + ';stroke-width:.6"/>';
   }
   var indigo = {
-    carrier: "Harmony", lock: true, glass: "#c9ccf5,#8d90c4,#7a7ea8", date: "#eef0ff",
+    carrier: "HS", lock: true, glass: "#c9ccf5,#8d90c4,#7a7ea8", date: "#eef0ff",
     back: layer(grad("boot-i0", 1, 1, "#2c2a48 0,#12111d .6,#191829 1") + grad("boot-i1", 1, .6, "#4a4672 0,#1b1a2e .55,#2b2a4a 1"),
       '<rect width="100" height="217" style="fill:url(#boot-i0)"/>' +
       fold("M-5 -5H38C62 12 46 38 22 62C8 78 2 90 -5 100Z", "boot-i1", "#8f8fca") +
@@ -1536,7 +1544,7 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
       fold("M105 118C86 152 52 166 48 188C45 202 52 212 60 222H105Z", "boot-i3", "#aab2e0"))
   };
   var champagne = {
-    carrier: "Harmony", lock: false, glass: "#ffe9cc,#d9a872,#fff1dc", date: "#fff",
+    carrier: "HS", lock: false, glass: "#ffe9cc,#d9a872,#fff1dc", date: "#fff",
     back: layer(grad("boot-c0", 1, .8, "#a8712f 0,#4d3822 .45,#8d7862 .75,#d9d0c5 1") + grad("boot-c1", 1, 1, "#e2d5c4 0,#8a7358 .45,#4a3a2a 1"),
       '<rect width="100" height="217" style="fill:url(#boot-c0)"/>' +
       fold("M-5 36C16 44 20 62 8 80C2 90 -2 96 -5 104Z", "boot-c1", "#f3e6d2") +
@@ -1549,7 +1557,7 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
   /* Green stripes: six columns, each with its own light falloff. */
   var stripes = ["#1a240f 0,#8a9484 22,#e8ebe6 37,#12391c 62,#0a2410 76,#0c1405 100", "#18240f 0,#0f2a10 25,#a9b1a6 50,#0d2a12 75,#101a08 100", "#082a10 0,#0e2e14 40,#8e968c 52,#687264 62,#132a12 76,#081505 100", "#e6e8e4 0,#a9b1a8 20,#0f2a12 48,#cfd3cc 68,#7b8576 80,#d8dbd6 100", "#1c2611 0,#5b6650 25,#0c2a12 52,#e9ebe7 70,#4a5340 85,#1a2210 100", "#101c08 0,#06200c 38,#f2f3f0 60,#cfd3ca 68,#27301d 83,#0d1506 100"];
   var green = {
-    carrier: "Harmony", lock: false, glass: "#ffffff,#cfe0cc,#6f9a74", date: "#eefbec", front: "",
+    carrier: "HS", lock: false, glass: "#ffffff,#cfe0cc,#6f9a74", date: "#eefbec", front: "",
     back: '<div class="boot-layer" style="display:flex">' + stripes.map(function (stops) {
       return '<i style="flex:1;background:linear-gradient(' + stops.replace(/ (\d+)/g, " $1%") + ')"></i>';
     }).join("") + '</div>'
@@ -1888,7 +1896,9 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
           <div class="phone-outer">
             <div class="phone-notch"></div>
             <div class="phone-screen">
-              <img class="phone-screen-shot" src="portfolio-screenshots/blanksquareproductions-home.png" alt="Blank Square Productions — home page" loading="eager" decoding="async" />
+              <video class="phone-screen-shot" autoplay muted loop playsinline preload="metadata" poster="portfolio-screenshots/blanksquare-home-poster.png" aria-label="Blank Square Productions — home page reel">
+                <source src="portfolio-screenshots/blanksquare-home-preview.mp4" type="video/mp4">
+              </video>
             </div>
             <div class="phone-home-btn"></div>
           </div>
