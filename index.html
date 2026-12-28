@@ -468,6 +468,11 @@ a.phone-frame:focus-visible{outline:2px solid var(--purple2);outline-offset:2px}
 .case-media--shot img{
   width:100%;height:auto;max-height:100%;min-height:0;aspect-ratio:auto;object-fit:contain;background:transparent;
 }
+/* Mac apps: real window captures stacked, with the app icon in the same corner as the phones */
+.case-mac{position:relative;width:min(230px,94%);display:grid;gap:12px;padding-bottom:16px}
+.case-media--shot .case-mac-shot{aspect-ratio:auto;object-fit:contain;border-radius:12px;box-shadow:0 0 0 1px rgba(26,21,32,.14),0 14px 30px rgba(26,21,32,.24)}
+.case-mac .phone-app-icon-link{width:58px;height:58px;bottom:0;right:-6px;border-radius:16px}
+.case-media--shot .phone-app-icon{height:100%;object-fit:cover}
 
 /* Add-ons */
 .addons{display:grid;gap:12px}
@@ -1327,7 +1332,9 @@ body.nav-open{overflow:hidden}
   .case-media--phone{padding:16px 10px 8px}
   .case-phone{width:min(168px,74%)}
   .case-phone .phone-app-icon-link{width:46px;height:46px}
-  .case-media--shot{padding:12px 10px}
+  .case-media--shot{padding:38px 10px 12px}
+  .case-mac{gap:9px;padding-bottom:12px}
+  .case-mac .phone-app-icon-link{width:46px;height:46px}
   .svc-cluster{flex:0 0 80%;scroll-snap-align:start}
   /* What I handle: cards come first on phones (drop the example box and dashboard shot) */
   #services-hero .svc-story-proof,#services-hero .svc-shot{display:none}
@@ -1981,18 +1988,40 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
 
       <article class="case">
         <div class="case-media case-media--shot">
-          <img src="portfolio-screenshots/coucou-notch.png" alt="Coucou desk, usage on top and terminals below" loading="lazy">
+          <div class="case-mac">
+            <img class="case-mac-shot" src="portfolio-screenshots/coucou-usage.png" alt="Coucou desk showing AI plan usage" loading="lazy">
+            <img class="case-mac-shot" src="portfolio-screenshots/coucou-terminals.png" alt="Coucou desk showing color-coded terminal sessions" loading="lazy">
+          </div>
         </div>
         <div class="case-body">
           <span class="case-tag">Mac app</span>
-          <h3>Coucou</h3>
+          <h3>Coucou, my build</h3>
           <p><strong>The pain point:</strong> Terminals, music, and the calendar are all moving, and none of that shows on the menu bar.<br>
-          <strong>What I built:</strong> A Mac notch that opens into a small desk — usage, what’s playing, the next event, and the terminal sessions — then collapses back into the notch.<br>
-          <strong>The result:</strong> Running on this Mac. One click opens it, and it tucks away when you move on.</p>
-          <div class="case-meta"><span>Native app</span><span>Menu bar</span><span>On this Mac</span></div>
+          <strong>What I built:</strong> My own version of the open-source notch app by Louis Raillé. I added a small desk with AI plan usage, what’s playing, the next event, and color-coded terminal sessions.<br>
+          <strong>The result:</strong> Running on my own Mac. One click opens it, and it tucks away when I move on.</p>
+          <div class="case-meta"><span>Native app</span><span>Mac notch</span><span>Open source</span></div>
           <div class="case-links">
-            <a href="https://github.com/samuelsanchez175-oss/coucou" target="_blank" rel="noopener">Download on GitHub →</a>
+            <a href="https://github.com/samuelsanchez175-oss/coucou" target="_blank" rel="noopener">View my code →</a>
+            <a href="https://github.com/Louis-CFM/coucou" target="_blank" rel="noopener">Original by Louis Raillé →</a>
           </div>
+        </div>
+      </article>
+
+      <article class="case">
+        <div class="case-media case-media--shot">
+          <div class="case-mac">
+            <img class="case-mac-shot" src="portfolio-screenshots/ghost-writer-suggestion.png" alt="Ghost Writer finishing a sentence in a text document" loading="lazy">
+            <img class="case-mac-shot" src="portfolio-screenshots/ghost-writer-settings.png" alt="Ghost Writer settings window" loading="lazy">
+            <span class="phone-app-icon-link" aria-hidden="true"><img class="phone-app-icon" src="portfolio-screenshots/ghost-writer-icon.png" alt=""></span>
+          </div>
+        </div>
+        <div class="case-body">
+          <span class="case-tag">Mac app</span>
+          <h3>Ghost Writer</h3>
+          <p><strong>The pain point:</strong> Typing the same kinds of sentences all day is slow, and most AI writing tools send your words to someone else’s server.<br>
+          <strong>What I built:</strong> A Mac menu bar app that suggests the rest of your sentence as you type, right after the cursor. Tab takes the next word. The AI model runs on the Mac itself.<br>
+          <strong>The result:</strong> Running on my own Mac, with no subscription, and what I type stays on it.</p>
+          <div class="case-meta"><span>Native app</span><span>Menu bar</span><span>Private, on-device AI</span></div>
         </div>
       </article>
     </div>
