@@ -470,7 +470,7 @@ a.phone-frame:focus-visible{outline:2px solid var(--purple2);outline-offset:2px}
 }
 /* Mac apps: real window captures stacked, with the app icon in the same corner as the phones */
 .case-mac{position:relative;width:min(230px,94%);display:grid;gap:12px;padding-bottom:16px}
-.case-media--shot .case-mac-shot{border-radius:12px;box-shadow:0 0 0 1px rgba(26,21,32,.14),0 14px 30px rgba(26,21,32,.24)}
+.case-media--shot .case-mac-shot{aspect-ratio:auto;object-fit:contain;border-radius:12px;box-shadow:0 0 0 1px rgba(26,21,32,.14),0 14px 30px rgba(26,21,32,.24)}
 .case-mac .phone-app-icon-link{width:58px;height:58px;bottom:0;right:-6px;border-radius:16px}
 .case-media--shot .phone-app-icon{height:100%;object-fit:cover}
 
