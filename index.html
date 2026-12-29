@@ -429,7 +429,7 @@ a.phone-frame:focus-visible{outline:2px solid var(--purple2);outline-offset:2px}
 
 /* Case studies */
 .cases{display:grid;gap:16px}
-@media(min-width:800px){.cases{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:800px){.cases{grid-template-columns:repeat(2,1fr)}.case:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 8px)}}
 .case{position:relative;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;display:grid}
 @media(min-width:560px){.case{grid-template-columns:.9fr 1.1fr}}
 .case-media{min-height:180px;background:var(--bg2)}
@@ -579,6 +579,7 @@ h2 .chip-new,h3 .chip-new,.kicker .chip-new{position:relative;top:-2px}
 /* Products showcase */
 .products-grid{display:grid;gap:16px}
 @media(min-width:800px){.products-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1040px){.products-grid{grid-template-columns:repeat(3,1fr)}}
 .product-card{
   background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
   padding:22px 20px;display:flex;flex-direction:column;gap:12px;
@@ -1626,6 +1627,11 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
       data-preview-title="Penwork Studio"
       data-preview-kicker="iOS app"
       data-preview-url="App marketing page">Penwork Studio</a>
+    <a href="alamo-marketing.html"
+      data-preview-img="portfolio-screenshots/alamo-app/iphone/engine-cutaway.webp"
+      data-preview-title="Alamo Car Parts"
+      data-preview-kicker="iOS app, coming soon"
+      data-preview-url="App marketing page">Alamo Car Parts</a>
   </div>
 </div>
 
@@ -1663,7 +1669,7 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
       <h2>One studio for the full stack of customer-facing product.</h2>
       <p>Whether you need a landing page that converts, a store that checks out cleanly, or an app on the App Store — the goal is the same: clear, professional work you can ship.</p>
     </div>
-    <p class="proof-line">I use the same craft for <strong>client sites</strong> and for products I ship on the App Store — including <strong>CDL One Stop</strong> and <strong>Penwork Studio</strong>.
+    <p class="proof-line">I use the same craft for <strong>client sites</strong> and for products I ship on the App Store — including <strong>CDL One Stop</strong> and <strong>Penwork Studio</strong>, with <strong>Alamo Car Parts</strong> coming next.
     </p>
     <div class="services">
       <article class="service">
@@ -2008,6 +2014,46 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
         <p class="site-card-result">Penwork Studio: iPhone app where songwriters draft lyrics.</p>
       </div>
 
+      <!-- Alamo Car Parts: engine -->
+      <div class="site-card" data-portfolio-site="alamocarparts">
+        <a class="phone-frame" href="alamo-marketing.html" data-preview-id="alamo-engine-cutaway" aria-label="View the Alamo Car Parts app page">
+          <div class="phone-outer">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <img class="phone-screen-shot" src="portfolio-screenshots/alamo-app/iphone/engine-cutaway.webp" alt="Alamo Car Parts, a BMW engine cut open in 3D" loading="lazy" decoding="async" />
+            </div>
+            <div class="phone-home-btn"></div>
+          </div>
+          <span class="phone-app-icon-link" aria-hidden="true">
+            <img class="phone-app-icon" src="portfolio-screenshots/alamo-icon.png" alt="" aria-hidden="true" />
+          </span>
+        </a>
+        <div class="page-type-badge">
+          <span class="page-badge active page-badge--home">Engine</span>
+        </div>
+        <p class="site-card-result">Alamo Car Parts: iPhone app that finds the part behind a car noise. Coming soon.</p>
+      </div>
+
+      <!-- Alamo Car Parts: diagnose -->
+      <div class="site-card" data-portfolio-site="alamocarparts">
+        <a class="phone-frame" href="alamo-marketing.html" data-preview-id="alamo-likely" aria-label="View the Alamo Car Parts app page">
+          <div class="phone-outer">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <img class="phone-screen-shot" src="portfolio-screenshots/alamo-app/iphone/likely.webp" alt="Alamo Car Parts, the likely part in 3D with sounds to compare" loading="lazy" decoding="async" />
+            </div>
+            <div class="phone-home-btn"></div>
+          </div>
+          <span class="phone-app-icon-link" aria-hidden="true">
+            <img class="phone-app-icon" src="portfolio-screenshots/alamo-icon.png" alt="" aria-hidden="true" />
+          </span>
+        </a>
+        <div class="page-type-badge">
+          <span class="page-badge active page-badge--info">Diagnose</span>
+        </div>
+        <p class="site-card-result">Alamo Car Parts: iPhone app that finds the part behind a car noise. Coming soon.</p>
+      </div>
+
         </div>
       </div>
       <button type="button" class="carousel-nav-btn" data-carousel-next aria-label="Next project">&#8250;</button>
@@ -2103,6 +2149,30 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
       </article>
 
       <article class="case">
+        <div class="case-media case-media--phone">
+          <div class="case-phone">
+            <div class="phone-outer">
+              <div class="phone-screen">
+                <img class="phone-screen-shot" src="portfolio-screenshots/alamo-app/iphone/likely.webp" alt="Alamo Car Parts app" loading="lazy">
+              </div>
+            </div>
+            <span class="phone-app-icon-link" aria-hidden="true"><img class="phone-app-icon" src="portfolio-screenshots/alamo-icon.png" alt=""></span>
+          </div>
+        </div>
+        <div class="case-body">
+          <span class="case-tag">iOS product</span>
+          <h3>Alamo Car Parts</h3>
+          <p><strong>The pain point:</strong> A car makes a noise, and it’s hard to describe it to a mechanic or know which part is behind it.<br>
+          <strong>What I built:</strong> A native app that records the noise, asks a few questions, and shows the likely part in 3D, with engines, fuse boxes and warning lights to explore.<br>
+          <strong>The result:</strong> Running on iPhone and iPad, and coming soon to the App Store.</p>
+          <div class="case-meta"><span>Native app</span><span>3D engines</span><span>Coming soon</span></div>
+          <div class="case-links">
+            <a href="alamo-marketing.html">View app page →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="case">
         <div class="case-media case-media--shot">
           <div class="case-mac">
             <img class="case-mac-shot" src="portfolio-screenshots/coucou-usage.png" alt="Coucou desk showing AI plan usage" loading="lazy">
@@ -2152,7 +2222,7 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
 <section class="section" id="products">
   <div class="wrap">
     <div class="section-head">
-      <h2>My own apps, live on the App Store.</h2>
+      <h2>My own apps, on the App Store and on the way.</h2>
     </div>
     <div class="products-grid">
       <article class="product-card">
@@ -2193,6 +2263,23 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
             <img class="store" src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
           </a>
           <a class="btn btn-secondary" href="penwork-marketing.html">Marketing page</a>
+        </div>
+      </article>
+      <article class="product-card">
+        <span class="chip-new chip-new--block">Coming soon</span>
+        <div class="product-card-top">
+          <img src="portfolio-screenshots/alamo-icon.png" alt="Alamo Car Parts">
+          <div>
+            <h3>Alamo Car Parts</h3>
+            <p class="product-tagline">Record the noise your car makes and see the likely part in 3D.</p>
+            <p class="product-by">A Harmony Stack product</p>
+          </div>
+        </div>
+        <div class="product-meta">
+          <span>iPhone</span><span>iPad</span><span>App Store soon</span><span>Free</span>
+        </div>
+        <div class="product-actions">
+          <a class="btn btn-secondary" href="alamo-marketing.html">Marketing page</a>
         </div>
       </article>
     </div>
@@ -2860,6 +2947,7 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
       <a href="#contact">Contact</a>
       <a href="cdl-marketing.html">CDL One Stop</a>
       <a href="penwork-marketing.html">Penwork</a>
+      <a href="alamo-marketing.html">Alamo Car Parts</a>
       <a href="cdl-privacy.html">Privacy</a>
       <a href="cdl-terms.html">Terms</a>
       <a href="mailto:harmonystack@gmail.com">harmonystack@gmail.com</a>
