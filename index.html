@@ -579,7 +579,7 @@ h2 .chip-new,h3 .chip-new,.kicker .chip-new{position:relative;top:-2px}
 /* Products showcase */
 .products-grid{display:grid;gap:16px}
 @media(min-width:800px){.products-grid{grid-template-columns:1fr 1fr}}
-@media(min-width:1040px){.products-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1040px){.products-grid{grid-template-columns:repeat(6,1fr)}.products-grid>*{grid-column:span 2}.products-grid>:nth-child(n+4){grid-column:span 3}}
 .product-card{
   background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
   padding:22px 20px;display:flex;flex-direction:column;gap:12px;
@@ -2187,7 +2187,6 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
           <strong>The result:</strong> Running on my own Mac. One click opens it, and it tucks away when I move on.</p>
           <div class="case-meta"><span>Native app</span><span>Mac notch</span><span>Open source</span></div>
           <div class="case-links">
-            <a href="https://github.com/samuelsanchez175-oss/coucou" target="_blank" rel="noopener">View my code →</a>
             <a href="https://github.com/Louis-CFM/coucou" target="_blank" rel="noopener">Original by Louis Raillé →</a>
           </div>
         </div>
@@ -2284,6 +2283,41 @@ html.lenis .hero-visual{transform:translate3d(0,var(--lenis-hero,0px),0)}
         </div>
         <div class="product-actions">
           <a class="btn btn-secondary" href="alamo-marketing.html">Marketing page</a>
+        </div>
+      </article>
+      <article class="product-card">
+        <span class="chip-new chip-new--block">Product</span>
+        <div class="product-card-top">
+          <img src="portfolio-screenshots/ghost-writer-icon.png" alt="">
+          <div>
+            <h3>Ghost Writer</h3>
+            <p class="product-tagline">Finishes your sentences as you type, in any Mac app. The AI runs on your own Mac.</p>
+            <p class="product-by">A Harmony Stack product</p>
+          </div>
+        </div>
+        <div class="product-meta">
+          <span>Mac</span><span>Menu bar</span><span>On-device AI</span><span>Free</span>
+        </div>
+        <div class="product-actions">
+          <a class="btn btn-secondary" href="https://github.com/samuelsanchez175-oss/ghost-writer-app/releases/latest" target="_blank" rel="noopener">Download for Mac</a>
+          <a class="btn btn-secondary" href="https://github.com/samuelsanchez175-oss/ghost-writer-app" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+      </article>
+      <article class="product-card">
+        <span class="chip-new chip-new--block">My build</span>
+        <div class="product-card-top">
+          <img src="portfolio-screenshots/coucou-build-icon.svg" alt="">
+          <div>
+            <h3>Coucou, my build</h3>
+            <p class="product-tagline">A small desk in the Mac notch: AI plan usage, music, your next event, and terminal sessions.</p>
+            <p class="product-by">Based on Louis Raillé’s open-source app</p>
+          </div>
+        </div>
+        <div class="product-meta">
+          <span>Mac</span><span>Notch</span><span>Open source</span>
+        </div>
+        <div class="product-actions">
+          <a class="btn btn-secondary" href="https://github.com/Louis-CFM/coucou" target="_blank" rel="noopener">Original on GitHub</a>
         </div>
       </article>
     </div>
