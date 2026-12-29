@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0c0f">
+<title>Alamo Car Parts: find the noise, see the part</title>
+<meta name="description" content="Record the noise your car makes, answer a few quick questions, and see the likely part in 3D. Coming soon to iPhone and iPad.">
+<link rel="canonical" href="https://harmony-stack-productions.vercel.app/alamo-marketing">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Alamo Car Parts: find the noise, see the part">
+<meta property="og:description" content="Record the noise your car makes, answer a few quick questions, and see the likely part in 3D. Coming soon to iPhone and iPad.">
+<meta property="og:url" content="https://harmony-stack-productions.vercel.app/alamo-marketing">
+<meta property="og:image" content="https://harmony-stack-productions.vercel.app/portfolio-screenshots/alamo-app/share.jpg">
+<link rel="icon" href="portfolio-screenshots/alamo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="alamo.css">
+</head>
+<body>
+<nav class="app-nav" aria-label="Alamo Car Parts">
+  <a class="app-nav-brand" href="#top"><img src="portfolio-screenshots/alamo-icon.png" alt="" width="34" height="34"><span>Alamo Car Parts</span></a>
+  <div class="nav-right">
+    <a class="nav-link nav-link--studio" href="index.html">Harmony Stack ↗</a>
+    <a class="nav-link" href="alamo-support.html">Support</a>
+    <a class="nav-link" href="alamo-privacy.html">Privacy</a>
+    <a class="nav-cta" href="#download">Coming soon</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="hero-status"><i aria-hidden="true"></i>Coming soon to iPhone and iPad</p>
+      <h1><span>Find the noise.</span> <span>See the <em>part</em>.</span></h1>
+      <p class="hero-sub">Record the sound your car is making, answer a few quick questions, and see the likely part in 3D. Then take a clear one-page report to your mechanic.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#how">See how it works</a>
+        <a class="soon" href="#screens">Look at the screens</a>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phone phone--back"><img src="portfolio-screenshots/alamo-app/iphone/record.webp" alt="" width="720" height="1565"></div>
+      <div class="phone phone--front"><img src="portfolio-screenshots/alamo-app/iphone/likely.webp" alt="" width="720" height="1565"></div>
+    </div>
+  </div>
+</header>
+
+<!-- HOW IT WORKS -->
+<section class="knock" id="how">
+  <div class="wrap"><div class="head">
+    <h2>From a knock to the part that makes it.</h2>
+  </div></div>
+  <img class="knock-art" src="portfolio-screenshots/alamo-app/knock-to-part.webp" width="2200" height="943" alt="A sound wave with red knocks leads to an orange belt tensioner, which sits on an engine that has been taken apart">
+  <div class="wrap">
+    <ol class="steps">
+      <li><h3>Record the noise</h3><p>Hold your phone near the sound. Alamo marks each knock while you say where you hear it and when it happens.</p></li>
+      <li><h3>Narrow it down</h3><p>The list of possible parts gets shorter with each answer. Compare your noise with sample sounds and pick the closest one.</p></li>
+      <li><h3>See where it sits</h3><p>Open the part in 3D, take the system around it apart, and see where it goes on the car.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- SHOP REPORT -->
+<section class="section section--raised" id="report">
+  <div class="wrap split">
+    <div>
+      <h2>Walk into the shop with one clear page.</h2>
+      <p>Alamo turns the result into a report you can share as a PDF, so you don’t have to imitate the noise at the counter.</p>
+      <ul class="ticks">
+        <li><b>The problem in plain words:</b> where it is, when it happens and when it started</li>
+        <li><b>The parts to check,</b> most likely first, with a picture of where they sit</li>
+        <li><b>What to ask for,</b> such as a written estimate before any work</li>
+      </ul>
+    </div>
+    <img class="sheet" loading="lazy" src="portfolio-screenshots/alamo-app/report-page.webp" width="720" height="1208" alt="Shop report for a 2013 BMW 328i: rattle in the engine bay, belt tensioner to check first">
+  </div>
+</section>
+
+<!-- TRY ONE -->
+<section class="section" id="try">
+  <div class="wrap">
+    <div class="head"><h2>Try one yourself.</h2></div>
+    <div class="try" id="try-one">
+      <p class="try-q">A 2013 BMW 328i rattles at the front of the engine while it’s parked and running. Which part would you check first?</p>
+      <div class="try-opts" role="group" aria-label="Parts">
+        <button type="button" class="try-opt">Front brake pads</button>
+        <button type="button" class="try-opt" data-right>Belt tensioner</button>
+        <button type="button" class="try-opt">Wheel bearing</button>
+        <button type="button" class="try-opt">Wiper motor</button>
+      </div>
+      <div class="try-out" id="try-out" role="status"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCREENS -->
+<section class="section section--raised" id="screens">
+  <div class="wrap">
+    <div class="head"><h2>See it on your device.</h2></div>
+    <div class="dg-toggle" role="group" aria-label="Preview device">
+      <button type="button" class="dg-seg" data-device="iphone" aria-pressed="true" aria-controls="dg-iphone">iPhone</button>
+      <button type="button" class="dg-seg" data-device="ipad" aria-pressed="false" aria-controls="dg-ipad">iPad</button>
+      <button type="button" class="dg-seg" data-device="duo" aria-pressed="false" aria-controls="dg-duo">iPhone Duo</button>
+    </div>
+    <div data-device-gallery>
+      <div class="dg-group" id="dg-iphone" data-view="iphone">
+        <div class="dg-grid">
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/iphone/record.webp" width="720" height="1565" alt="Recording a noise while answering where and when it happens"></div>
+            <figcaption><b>Record the noise</b>Answer a few questions while it listens.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/iphone/likely.webp" width="720" height="1565" alt="The likely part, a belt tensioner, shown in 3D with sounds to compare"></div>
+            <figcaption><b>See the likely part</b>Compare your noise with sample sounds.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/iphone/report.webp" width="720" height="1565" alt="A one page shop report for a 2013 BMW 328i"></div>
+            <figcaption><b>Take a report to the shop</b>One page you can share as a PDF.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/iphone/engine-cutaway.webp" width="720" height="1565" alt="A BMW N20 engine cut open in 3D"></div>
+            <figcaption><b>Look inside the engine</b>Take it apart, or cut it open.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/iphone/enginebay-part.webp" width="720" height="1565" alt="The engine bay of a 2013 BMW 328i with the coolant tank named"></div>
+            <figcaption><b>Explore the engine bay</b>Tap a part to learn what it does.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/iphone/fusebox.webp" width="720" height="1565" alt="The fuse box under the hood of a 2013 BMW 328i"></div>
+            <figcaption><b>Find the right fuse</b>Every fuse with its number, size and place.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/iphone/warninglights.webp" width="720" height="1565" alt="Dash warning lights sorted by urgency"></div>
+            <figcaption><b>Know your warning lights</b>Tap the one that’s on in your dash.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/iphone/mindmap.webp" width="720" height="1565" alt="A map of how the engine’s jobs connect"></div>
+            <figcaption><b>See how it connects</b>Follow oil, fuel and air through the engine.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="dg-group" id="dg-ipad" data-view="ipad" hidden>
+        <div class="dg-grid">
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/ipad/record.webp" width="1000" height="1333" alt="Recording a noise while answering where and when it happens"></div>
+            <figcaption><b>Record the noise</b>Answer a few questions while it listens.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/ipad/likely.webp" width="1000" height="1333" alt="The likely part, a belt tensioner, shown in 3D with sounds to compare"></div>
+            <figcaption><b>See the likely part</b>Compare your noise with sample sounds.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/ipad/engine-cutaway.webp" width="1000" height="1333" alt="A BMW N20 engine cut open in 3D"></div>
+            <figcaption><b>Look inside the engine</b>Take it apart, or cut it open.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/ipad/enginebay.webp" width="1000" height="1333" alt="The engine bay of a 2013 BMW 328i in 3D"></div>
+            <figcaption><b>Explore the engine bay</b>Tap a part to learn what it does.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/ipad/fusebox.webp" width="1000" height="1333" alt="The fuse box under the hood of a 2013 BMW 328i"></div>
+            <figcaption><b>Find the right fuse</b>Every fuse with its number, size and place.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/ipad/warninglights.webp" width="1000" height="1333" alt="Dash warning lights sorted by urgency"></div>
+            <figcaption><b>Know your warning lights</b>Tap the one that’s on in your dash.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="dg-group" id="dg-duo" data-view="duo" hidden>
+        <div class="dg-grid">
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/duo/likely.webp" width="1100" height="774" alt="The likely part, a belt tensioner, shown in 3D with sounds to compare"></div>
+            <figcaption><b>See the likely part</b>Compare your noise with sample sounds.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/duo/engine-cutaway.webp" width="1100" height="774" alt="A BMW N20 engine cut open in 3D"></div>
+            <figcaption><b>Look inside the engine</b>Take it apart, or cut it open.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/duo/enginebay.webp" width="1100" height="774" alt="The engine bay of a 2013 BMW 328i in 3D"></div>
+            <figcaption><b>Explore the engine bay</b>Tap a part to learn what it does.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/duo/fusebox.webp" width="1100" height="774" alt="The fuse box under the hood of a 2013 BMW 328i"></div>
+            <figcaption><b>Find the right fuse</b>Every fuse with its number, size and place.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/duo/record.webp" width="1100" height="774" alt="Recording a noise while answering where and when it happens"></div>
+            <figcaption><b>Record the noise</b>Answer a few questions while it listens.</figcaption>
+          </figure>
+          <figure class="dg-item">
+            <div class="dg-frame"><img loading="lazy" src="portfolio-screenshots/alamo-app/duo/mindmap.webp" width="1100" height="774" alt="A map of how the engine’s jobs connect"></div>
+            <figcaption><b>See how it connects</b>Follow oil, fuel and air through the engine.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section class="section" id="inside">
+  <div class="wrap">
+    <div class="head"><h2>There’s a whole car in there.</h2></div>
+    <dl class="ledger">
+      <div><dt>20</dt><dd><b>systems to take apart in 3D,</b> from the front suspension and brakes to cooling, steering and starting</dd></div>
+      <div><dt>40+</dt><dd><b>engine bays to explore,</b> with the caps where the fluids go</dd></div>
+      <div><dt>40+</dt><dd><b>cars with their fuse boxes drawn,</b> so you can go from what stopped working to its fuse</dd></div>
+      <div><dt>14</dt><dd><b>BMW models with a warning light guide:</b> what the light means and how urgent it is</dd></div>
+    </dl>
+    <p class="cars-note">BMW comes first, with selected Porsche, Honda, Toyota, Nissan, Acura and Tesla models. What you see depends on your car.</p>
+  </div>
+</section>
+
+<!-- QUESTIONS -->
+<section class="section section--raised" id="faq">
+  <div class="wrap">
+    <div class="head"><h2>Straight answers.</h2></div>
+    <div class="faq">
+      <details open><summary>When can I get it?</summary><p>We’re getting it ready for the App Store now. It opens in the United States first, and this page will link to it as soon as it’s out.</p></details>
+      <details><summary>What will it cost?</summary><p>The app is free, with no ads.</p></details>
+      <details><summary>Is the result certain?</summary><p>No. The recording alone can’t name a part. Alamo uses your answers to narrow down the likely one. Have a mechanic confirm it before you buy parts or drive a car that feels unsafe.</p></details>
+      <details><summary>Do I need an account?</summary><p>No. Your recordings, your car and your settings stay on your device. The <a href="alamo-privacy.html">privacy policy</a> has the details.</p></details>
+      <details><summary>Which devices does it run on?</summary><p>iPhone and iPad with iOS 17 or later. On iPhone Duo and iPad the screens use the extra room.</p></details>
+      <details><summary>Does it work without internet?</summary><p>The engines, engine bays and fuse boxes do. Some 3D cars and part photos need a connection.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="closing" id="download">
+  <div class="wrap">
+    <img src="portfolio-screenshots/alamo-icon.png" alt="" width="84" height="84">
+    <h2>Know what it is before you pay for it.</h2>
+    <p>Alamo Car Parts is coming soon to the App Store for iPhone and iPad. Is your car missing? Tell us its make, model and year.</p>
+    <a class="btn" href="alamo-support.html">Write to us</a>
+  </div>
+</section>
+
+<div class="studio">
+  <p>A Harmony Stack product. Need a website, Shopify store or app built the same way?</p>
+  <a href="index.html">Hire Harmony Stack →</a>
+</div>
+
+<footer class="app-footer">
+  <div class="app-footer-brand"><img src="portfolio-screenshots/alamo-icon.png" alt="" width="28" height="28">Alamo Car Parts</div>
+  <div class="app-footer-links">
+    <a href="alamo-marketing.html">Home</a>
+    <a href="alamo-support.html">Support</a>
+    <a href="alamo-privacy.html">Privacy</a>
+    <a href="index.html">Harmony Stack</a>
+  </div>
+  <p class="app-footer-fine">Alamo Car Parts is a Harmony Stack product. It gives guidance only and doesn’t replace an inspection by a qualified mechanic. If your car feels unsafe to drive, stop and get help. Alamo Car Parts is independent and isn’t affiliated with or endorsed by any car maker. © 2026 Harmony Stack.</p>
+</footer>
+
+<script>
+(function(){
+  var box=document.getElementById('try-one'),out=document.getElementById('try-out');
+  if(!box||!out)return;
+  var opts=[].slice.call(box.querySelectorAll('.try-opt'));
+  function reset(){
+    opts.forEach(function(o){o.disabled=false;o.classList.remove('is-right','is-off');});
+    out.textContent='';opts[0].focus();
+  }
+  opts.forEach(function(b){
+    b.addEventListener('click',function(){
+      var ok=b.hasAttribute('data-right');
+      opts.forEach(function(o){o.disabled=true;if(o.hasAttribute('data-right'))o.classList.add('is-right');});
+      if(!ok)b.classList.add('is-off');
+      var lead=document.createElement('b');
+      lead.textContent=ok?'That’s where Alamo starts too. ':'Alamo starts with the belt tensioner. ';
+      var again=document.createElement('button');
+      again.type='button';again.className='try-again';again.textContent='Try again';
+      again.addEventListener('click',reset);
+      out.replaceChildren(lead,document.createTextNode('It sits at the front of the engine, and a weak spring rattles. The app then has you compare it with the air conditioning compressor and the timing chain. '),again);
+    });
+  });
+})();
+(function(){
+  var segs=[].slice.call(document.querySelectorAll('.dg-seg')),groups=[].slice.call(document.querySelectorAll('.dg-group'));
+  segs.forEach(function(s){
+    s.addEventListener('click',function(){
+      var v=s.getAttribute('data-device');
+      groups.forEach(function(g){g.hidden=g.getAttribute('data-view')!==v;});
+      segs.forEach(function(x){x.setAttribute('aria-pressed',String(x===s));});
+    });
+  });
+})();
+</script>
+
+<!-- Vercel Web Analytics (static HTML, works when deployed on Vercel) -->
+<script>
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+</script>
+<script src="js/vercel-analytics.js"></script>
+
+</body>
+</html>
